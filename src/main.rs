@@ -1,7 +1,7 @@
 // function to add the elements of two arrays
 fn add(x: &[f32], y: &mut [f32]) {
     for i in 0..x.len() {
-        y[i] = x[i] + y[i];
+        y[i] += x[i];
     }
 }
 
